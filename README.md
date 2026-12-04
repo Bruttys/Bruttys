@@ -57,9 +57,7 @@ e **forense digital**, e gosto muito de investigar transações em blockchain.
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
   <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white">
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white">
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white">
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black">
 </p>
 
 **Segurança**
@@ -80,19 +78,11 @@ e **forense digital**, e gosto muito de investigar transações em blockchain.
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td valign="top">
       <h3>🎮 OBL1VION</h3>
       <p>Jogo 2D de conscientização em cibersegurança, com cenários de <b>phishing</b> e <b>engenharia social</b>, desenvolvido em equipe para o <b>Challenge FIAP + Leroy Merlin</b>.</p>
       <code>Conscientização</code>
       <code>Jogo 2D</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🖥️ Mini-SOC</h3>
-      <p>Pipeline de <b>varredura contínua</b> com triagem manual de alertas.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-      <img src="https://img.shields.io/badge/Nmap-0E83CD?style=flat-square&logo=nmap&logoColor=white">
-      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white">
-      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white">
     </td>
   </tr>
 </table>
