@@ -71,7 +71,7 @@ e **forense digital**, e gosto muito de investigar transações em blockchain.
   <img src="https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logo=nmap&logoColor=white">
   <img src="https://img.shields.io/badge/Snort-E8303A?style=for-the-badge&logo=snort&logoColor=white">
   <img src="https://img.shields.io/badge/VirusTotal-394EFF?style=for-the-badge&logo=virustotal&logoColor=white">
-  <img src="https://img.shields.io/badge/Shodan-B80000?style=for-the-badge&logo=shodan&logoColor=white">
+  <img src="https://img.shields.io/badge/Shodan-B80000?style=for-the-badge&logo=shodan&logoColor=white&v=2">
   <img src="https://img.shields.io/badge/MITRE_ATT%26CK-0d1b36?style=for-the-badge&logoColor=white">
 </p>
 
@@ -84,8 +84,8 @@ e **forense digital**, e gosto muito de investigar transações em blockchain.
     <td width="50%" valign="top">
       <h3>🎮 OBL1VION</h3>
       <p>Jogo 2D de conscientização em cibersegurança, com cenários de <b>phishing</b> e <b>engenharia social</b>, desenvolvido em equipe para o <b>Challenge FIAP + Leroy Merlin</b>.</p>
-      <img src="https://img.shields.io/badge/Awareness-1f6feb?style=flat-square">
-      <img src="https://img.shields.io/badge/Game_2D-0d1b36?style=flat-square">
+      <img src="https://img.shields.io/badge/Conscientiza%C3%A7%C3%A3o-1f6feb?style=flat-square&v=2">
+      <img src="https://img.shields.io/badge/Jogo_2D-0d1b36?style=flat-square&v=2">
     </td>
     <td width="50%" valign="top">
       <h3>🖥️ Mini-SOC</h3>
