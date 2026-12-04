@@ -63,7 +63,7 @@ def write(name, content):
 def header():
     h = 330
     b = corners(16, 16, W - 32, h - 32, DIM, 16)
-    b += t(40, 50, "CASE FILE // BRUTTYS", 12, AMBER, 700, extra='letter-spacing="3"')
+    b += t(40, 50, "CASE FILE", 12, AMBER, 700, extra='letter-spacing="3"')
     b += f'<circle class="blink" cx="{W-160}" cy="46" r="4" fill="{RED}"/>'
     b += t(W - 40, 50, "MONITORANDO", 12, MUTED, anchor="end", extra='letter-spacing="2"')
 
