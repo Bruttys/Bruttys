@@ -68,7 +68,7 @@ def header():
     b += t(W - 40, 50, "MONITORANDO", 12, MUTED, anchor="end", extra='letter-spacing="2"')
 
     # hex dump ao fundo, à direita
-    phrase = b"SEGUINDO O RASTRO DOS LOGS A BLOCKCHAIN. TODA AMEACA DEIXA RASTRO."
+    phrase = b"SEGUINDO O RASTRO DO ALERTA A EVIDENCIA. TODA AMEACA DEIXA RASTRO."
     for i in range(6):
         chunk = phrase[i * 8:(i + 1) * 8].ljust(8, b".")
         hexs = " ".join(f"{c:02x}" for c in chunk)
@@ -80,12 +80,12 @@ def header():
     b += t(40, 128, "GUSTAVO", 46, TXT, 800, extra='letter-spacing="1"')
     b += t(40, 178, "FERNANDES", 46, TXT, 800, extra='letter-spacing="1"')
     b += f'<rect x="40" y="196" width="64" height="3" fill="{CYAN}"/>'
-    b += t(116, 201, "Blue Team · CTI · DFIR · Blockchain Forensics", 14, CYAN, 600)
-    b += (f'<text class="m" x="40" y="232" font-size="14" fill="{MUTED}">&gt; seguindo o rastro, dos logs à blockchain'
+    b += t(116, 201, "Blue Team · Cyber Threat Intelligence · DFIR", 14, CYAN, 600)
+    b += (f'<text class="m" x="40" y="232" font-size="14" fill="{MUTED}">&gt; seguindo o rastro, do alerta à evidência'
           f'<tspan class="blink" fill="{CYAN}">▌</tspan></text>')
 
     # trilha da investigação
-    nodes = ["LOG", "HOST", "REDE", "IOC", "WALLET", "ON-CHAIN"]
+    nodes = ["ALERTA", "LOG", "HOST", "REDE", "IOC", "EVIDÊNCIA"]
     y, x0, x1 = 270, 70, W - 70
     xs = [x0 + i * (x1 - x0) / (len(nodes) - 1) for i in range(len(nodes))]
     b += f'<line x1="{x0}" y1="{y}" x2="{x1}" y2="{y}" stroke="{LINE}" stroke-width="2"/>'
@@ -101,7 +101,7 @@ def header():
         b += t(x, y + 30, n, 11, AMBER if last else MUTED, 700 if last else 400, "middle", 'letter-spacing="1.5"')
     b += (f'<circle r="4" fill="{TXT}"><animateMotion dur="5s" repeatCount="indefinite" '
           f'path="M{x0} {y}H{x1}"/></circle>')
-    write("header.svg", svg(h, b, title="Gustavo Fernandes — Blue Team, CTI, DFIR e Blockchain Forensics"))
+    write("header.svg", svg(h, b, title="Gustavo Fernandes — Blue Team, CTI e DFIR"))
 
 
 # ---------------------------------------------------------------- whoami
@@ -112,7 +112,8 @@ def whoami():
         ("", "Banco de Dados — FIAP (a partir de 2027)"),
         ("atuação", "estagiário em suporte técnico e dev @ Bradesco"),
         ("estudando", "análise de malware · Snort · segurança de redes"),
-        ("foco", "Blue Team · CTI · forense digital · blockchain"),
+        ("foco", "Blue Team · CTI · forense digital"),
+        ("extra", "rastreio de transações em blockchain"),
     ]
     lh, y0 = 28, 84
     h = y0 + (len(rows) + 1) * lh + 30
@@ -143,19 +144,19 @@ def arsenal():
         ("02", "DEFESA", ["Firewall · WAF", "Proxy", "IDS / IPS", "NDR", "Snort"]),
         ("03", "FORENSE", ["FTK Imager", "Volatility", "Event Viewer"]),
         ("04", "INTEL", ["Maltego", "OSINT", "MITRE ATT&CK", "VirusTotal", "Shodan"]),
-        ("05", "BLOCKCHAIN", ["Análise on-chain", "Mapa de fraudes"]),
     ]
     stack = ["Python", "PHP", "JavaScript", "HTML", "SQL Server", "Flask", "Linux", "Kali Linux", "Nmap"]
-    cw, gap = 148, 8
-    x0 = (W - (5 * cw + 4 * gap)) / 2
+    gap = 10
+    cw = (W - 68 - 3 * gap) / 4
+    x0 = 34
     ly, cy, ch = 78, 100, 236
-    b = tab("02  DA REDE À BLOCKCHAIN", "pipeline de investigação")
-    centers = [x0 + i * (cw + gap) + cw / 2 for i in range(5)]
+    b = tab("02  ARSENAL", "da rede à evidência")
+    centers = [x0 + i * (cw + gap) + cw / 2 for i in range(4)]
     b += f'<line x1="{centers[0]}" y1="{ly}" x2="{centers[-1]}" y2="{ly}" stroke="{LINE}" stroke-width="2"/>'
     b += f'<line class="flow" x1="{centers[0]}" y1="{ly}" x2="{centers[-1]}" y2="{ly}" stroke="{CYAN}" stroke-width="2"/>'
     for i, (num, name, items) in enumerate(cols):
         x = x0 + i * (cw + gap)
-        last = i == 4
+        last = i == 3
         acc = AMBER if last else CYAN
         b += f'<line x1="{centers[i]}" y1="{ly}" x2="{centers[i]}" y2="{cy}" stroke="{LINE}" stroke-width="2"/>'
         b += f'<rect x="{centers[i]-6}" y="{ly-6}" width="12" height="12" transform="rotate(45 {centers[i]} {ly})" fill="{BG}" stroke="{acc}" stroke-width="2"/>'
@@ -181,7 +182,7 @@ def arsenal():
         b += t(cx + w / 2, sy + 4, s, 12, TXT, anchor="middle")
         cx += w + 8
     h = sy + 36
-    write("arsenal.svg", svg(h, b, title="Áreas: redes, defesa, forense, threat intelligence e blockchain"))
+    write("arsenal.svg", svg(h, b, title="Áreas: redes, defesa, forense e threat intelligence"))
     return cx
 
 

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Gustavo Fernandes — Blue Team | CTI | DFIR | Blockchain Forensics. Seguindo o rastro, dos logs à blockchain.">
+  <img src="assets/header.svg" width="100%" alt="Gustavo Fernandes — Blue Team | Cyber Threat Intelligence | DFIR. Seguindo o rastro, do alerta à evidência.">
 </p>
 
 <p align="center">
@@ -9,11 +9,11 @@
 </p>
 
 <p align="center">
-  <img src="assets/whoami.svg" width="100%" alt="Quem sou: Gustavo Fernandes. Defesa Cibernética na FIAP (2026) e Banco de Dados na FIAP (a partir de 2027). Estagiário em suporte técnico e desenvolvimento no Bradesco. Estudando análise de malware, Snort e segurança de redes. Foco em Blue Team, CTI, forense digital e blockchain.">
+  <img src="assets/whoami.svg" width="100%" alt="Quem sou: Gustavo Fernandes. Defesa Cibernética na FIAP (2026) e Banco de Dados na FIAP (a partir de 2027). Estagiário em suporte técnico e desenvolvimento no Bradesco. Estudando análise de malware, Snort e segurança de redes. Foco em Blue Team, CTI e forense digital. Extra: rastreio de transações em blockchain.">
 </p>
 
 <p align="center">
-  <img src="assets/arsenal.svg" width="100%" alt="Da rede à blockchain. Redes: Wireshark, IPv4/IPv6, VLANs, NAT, roteamento, DNS, HTTP/HTTPS e TLS. Defesa: Firewall, WAF, Proxy, IDS/IPS, NDR e Snort. Forense: FTK Imager, Volatility e Event Viewer. Intel: Maltego, OSINT, MITRE ATT&CK, VirusTotal e Shodan. Blockchain: análise on-chain e mapeamento de fraudes. Stack: Python, PHP, JavaScript, HTML, SQL Server, Flask, Linux, Kali Linux e Nmap.">
+  <img src="assets/arsenal.svg" width="100%" alt="Arsenal, da rede à evidência. Redes: Wireshark, IPv4/IPv6, VLANs, NAT, roteamento, DNS, HTTP/HTTPS e TLS. Defesa: Firewall, WAF, Proxy, IDS/IPS, NDR e Snort. Forense: FTK Imager, Volatility e Event Viewer. Intel: Maltego, OSINT, MITRE ATT&CK, VirusTotal e Shodan. Stack: Python, PHP, JavaScript, HTML, SQL Server, Flask, Linux, Kali Linux e Nmap.">
 </p>
 
 <p align="center">
