@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="96" viewBox="0 0 840 96" role="img"><title>Toda ameaça deixa rastro.</title><defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#121c33" stroke-width="1"/></pattern><style>
+.m{font-family:'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'SFMono-Regular',Menlo,monospace}
+.blink{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.flow{stroke-dasharray:5 9;animation:flow 1.4s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-28}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></defs><rect width="840" height="96" rx="14" fill="#0a0f1c"/><rect width="840" height="96" rx="14" fill="url(#grid)" opacity=".55"/><rect x=".5" y=".5" width="839" height="95" rx="14" fill="none" stroke="#1e2a44"/><line x1="40" y1="48" x2="230.0" y2="48" stroke="#1e2a44" stroke-width="2"/><line x1="610.0" y1="48" x2="800" y2="48" stroke="#1e2a44" stroke-width="2"/><rect x="794" y="42" width="12" height="12" transform="rotate(45 800 48)" fill="#0a0f1c" stroke="#ffb020" stroke-width="2"/><text class="m" x="420.0" y="53" font-size="14" fill="#7d8aa6" font-weight="400" text-anchor="middle" letter-spacing="1">EOF // toda ameaça deixa rastro.</text></svg>
